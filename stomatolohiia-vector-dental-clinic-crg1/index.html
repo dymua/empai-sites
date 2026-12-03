@@ -3,288 +3,326 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#1F6F66">
-<title>Стоматологія Київ, пр. Науки — Vector Dental Clinic</title>
-<meta name="description" content="Стоматологія на проспекті Науки в Києві: лікування без болю, гігієна, протезування. Працюємо щодня 09:00–19:00. Зателефонуйте та запишіться до лікаря.">
-<meta property="og:title" content="Стоматологія Київ, пр. Науки — Vector Dental Clinic">
-<meta property="og:description" content="Лікування без болю, гігієна, протезування. Щодня 09:00–19:00.">
+<meta name="theme-color" content="#B3261E">
+<title>Стоматологія у Києві — Vector Dental Clinic</title>
+<meta name="description" content="Стоматологія Vector Dental Clinic на проспекті Науки, 80 у Києві: лікування зубів, гігієна, пародонт, протезування. Щодня 9:00–19:00. Телефонуйте та запишіться.">
+<meta property="og:title" content="Стоматологія у Києві — Vector Dental Clinic">
+<meta property="og:description" content="Лікування зубів, гігієна, пародонт, протезування на проспекті Науки, 80. Щодня 9:00–19:00.">
 <meta property="og:image" content="https://gz0.googleusercontent.com/grass-cs/AABkmLeAebgWxPqWRgBTgLRK7x59LM3jj5r3A7Cra0qOloreMIzTiMN9nGqETi15s3YbdQrsOl8x2FqhtseR-B3lzOnXFj7kAz7nZo45YhJaobJt13bH50GgQso6PClvNb_SMZRYXASKBg=w411-h411-k-no">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Playfair+Display:wght@500;700;800&display=swap" rel="stylesheet">
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <style>
-:root{--bg:#FAF5EC;--surface:#fff;--ink:#23302E;--muted:#5E6B67;--accent:#1F6F66;--accent2:#C9683F;--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:3rem;--s5:5rem;--r:24px}
+:root{--bg:#fff;--surface:#F2F2F0;--ink:#111;--muted:#5C5C5C;--accent:#B3261E;--accent2:#7A1914;--s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:72px;--f:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{overflow-x:clip}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:Manrope,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:1.0625rem;padding-bottom:72px}
-img{max-width:100%;display:block}
+body{font-family:'Onest',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:clamp(16px,1.2vw+12px,18px);padding-bottom:64px}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
-h1,h2,h3{font-family:Lora,serif;line-height:1.15}
-h1{font-size:clamp(2rem,6vw,3.6rem)}
-h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:var(--s3)}
-.wrap{width:min(1180px,100% - 2.5rem);margin:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--s2)}
 section{padding:var(--s5) 0;position:relative}
-.alt{background:var(--surface)}
-header{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.9);backdrop-filter:blur(10px)}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
-.logo{font-family:Lora,serif;font-weight:700;text-decoration:none;color:var(--accent)}
-nav{display:none;gap:1.4rem}
-nav a{text-decoration:none;font-weight:600;padding:.6rem 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.8rem 1.6rem;border-radius:99px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;transition:transform .3s,box-shadow .3s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,111,102,.3)}
-.btn.sm{padding:.5rem 1.1rem}
-.pulse{position:relative}
-.pulse::after{content:"";position:absolute;inset:0;border-radius:99px;border:2px solid var(--accent);animation:br 4s ease-in-out infinite;pointer-events:none}
-@keyframes br{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(1.35,1.6);opacity:0}}
-.hero{padding-top:var(--s4);overflow:hidden}
-.hg{display:grid;gap:var(--s4)}
-.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;animation:fl 12s ease-in-out infinite alternate;pointer-events:none}
-.o1{width:300px;height:300px;background:var(--accent2);top:-60px;right:-80px}
-.o2{width:240px;height:240px;background:var(--accent);bottom:0;left:-80px}
-@keyframes fl{to{transform:translate(30px,40px)}}
-.hook{display:inline-block;background:#fff;color:var(--accent2);font-weight:700;padding:.3rem 1rem;border-radius:99px;margin-bottom:var(--s2);border:1px solid #ecd9c6}
-.sub{margin:var(--s2) 0;color:var(--muted);max-width:52ch}
-.w{display:inline-block}
-.csub{display:block;color:var(--muted);font-size:.9rem;margin-top:.6rem}
-.proof{margin-top:var(--s2);font-weight:600}
-.proof a{color:var(--accent)}
-.arch{border-radius:999px 999px var(--r) var(--r);overflow:hidden;border:8px solid #E8C9A6;aspect-ratio:4/5;background:#e8dccb;max-width:460px;margin:auto}
-.arch img{width:100%;height:100%;object-fit:cover}
-.qc{background:#fff;border-radius:var(--r);padding:1rem 1.3rem;box-shadow:0 12px 30px rgba(35,48,46,.12);max-width:380px;margin:-40px auto 0;position:relative;font-family:Lora,serif}
-.mq{overflow:hidden;background:var(--accent);color:#fff;padding:1rem 0}
-.mt{display:flex;gap:3rem;width:max-content;animation:mq 50s linear infinite}
-.mt span{white-space:nowrap}
+h1,h2,h3{font-family:var(--f);line-height:1.1;font-weight:700}
+h1{font-size:clamp(2.4rem,8vw,5.4rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4.5vw,3.2rem);margin-bottom:var(--s4)}
+h3{font-size:1.3rem;margin-bottom:var(--s1)}
+.rule{height:1px;background:var(--ink);width:100%;transform-origin:left;margin-bottom:var(--s2)}
+.kick{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:var(--s2);display:block}
+.num{font-family:var(--f);color:var(--accent);font-size:1.4rem}
+.ul{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:4px;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:inherit;font-weight:600;transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(179,38,30,.28)}
+.btn:disabled{opacity:.6}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;flex:none}
+.run{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--ink)}
+.run .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.run small{font-size:.72rem;color:var(--muted);display:none;letter-spacing:.04em}
+.logo{font-family:var(--f);font-weight:800;text-decoration:none;font-size:1.05rem}
+nav{display:none;gap:20px}
+nav a{text-decoration:none;font-size:.92rem;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--accent)}
+.pg{font-family:var(--f);color:var(--accent);display:none;min-width:64px;text-align:right}
+.run .btn{min-height:44px;padding:8px 16px;font-size:.9rem}
+#hero{padding-top:var(--s4);overflow:hidden}
+.hgrid{display:grid;gap:var(--s3)}
+.hook{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:2px 12px;font-size:.85rem;margin-bottom:var(--s2)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w>span{display:inline-block}
+.side p{color:var(--muted);margin-bottom:var(--s3)}
+.sub{font-size:.9rem;color:var(--muted);margin-top:var(--s2)}
+.proof{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid var(--ink);font-size:.95rem}
+.proof a{color:var(--accent2);font-weight:600}
+figure{margin:0}
+figcaption{font-size:.82rem;color:var(--muted);margin-top:8px;border-top:1px solid #ccc;padding-top:6px}
+.frame{overflow:hidden;border:1px solid var(--ink);background:var(--surface)}
+.frame img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .8s}
+.frame:hover img{transform:scale(1.04)}
+.pull{font-family:var(--f);font-size:clamp(1.4rem,3vw,2rem);font-style:italic;border-left:4px solid var(--accent);padding-left:var(--s2);margin-top:var(--s3)}
+.hero-media{margin-top:var(--s4);display:grid;gap:var(--s3)}
+.mq{border-block:1px solid var(--ink);overflow:hidden;white-space:nowrap;padding:12px 0;font-family:var(--f);font-size:1.2rem}
+.mq div{display:inline-block;animation:mq 30s linear infinite;padding-left:0}
+.mq span{margin-right:32px}.mq b{color:var(--accent);margin-right:32px}
 @keyframes mq{to{transform:translateX(-50%)}}
 .grid{display:grid;gap:var(--s3)}
-.card{background:var(--surface);border-radius:var(--r);padding:var(--s3);box-shadow:0 4px 18px rgba(35,48,46,.07);transition:transform .3s,box-shadow .3s}
-.alt .card{background:var(--bg)}
-.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(35,48,46,.13)}
-.card h3{margin-bottom:.5rem;font-size:1.3rem}
+.card{border-top:1px solid var(--ink);padding-top:var(--s2);transition:transform .3s}
+.card:hover{transform:translateY(-4px)}
 .card p{color:var(--muted)}
-.ic{width:40px;height:40px;fill:none;stroke:var(--accent2);stroke-width:2;margin-bottom:.6rem}
-.note{background:var(--surface);border-left:6px solid var(--accent2);border-radius:var(--r);padding:var(--s3);box-shadow:0 4px 18px rgba(35,48,46,.07)}
-.note p{font-family:Lora,serif;font-size:1.15rem}
-.note small{display:block;margin-top:.8rem;color:var(--muted)}
-.st{color:var(--accent2);letter-spacing:2px}
-.steps{list-style:none;position:relative;display:grid;gap:var(--s3);padding-left:0}
-.steps li{background:var(--bg);border-radius:var(--r);padding:var(--s3);display:grid;gap:.3rem}
-.steps b{font-family:Lora,serif;font-size:2rem;color:var(--accent2)}
-.steps h3{font-size:1.2rem}
-.line{height:4px;background:#e8dccb;border-radius:4px;margin-bottom:var(--s3);overflow:hidden}
-.line i{display:block;height:100%;background:var(--accent2);transform-origin:left;transform:scaleX(1)}
-.gal{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.gal div{overflow:hidden;border-radius:var(--r);aspect-ratio:4/3}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.gal div:hover img{transform:scale(1.07)}
-details{background:var(--surface);border-radius:18px;margin-bottom:.8rem;padding:0 1.3rem;box-shadow:0 2px 10px rgba(35,48,46,.06)}
-summary{cursor:pointer;font-weight:700;min-height:56px;display:flex;align-items:center;list-style:none}
+.quote{background:var(--surface);padding:var(--s3);border-top:3px solid var(--accent)}
+.quote p:first-child::first-letter{font-family:var(--f);font-size:3.2rem;float:left;line-height:.9;margin-right:8px;color:var(--accent)}
+.quote .st{color:var(--accent);letter-spacing:2px}
+.quote cite{display:block;margin-top:var(--s2);font-style:normal;font-weight:600}
+.quote a{font-size:.85rem;color:var(--muted)}
+.gal{display:grid;gap:var(--s2);grid-template-columns:1fr}
+.steps{counter-reset:s;position:relative;display:grid;gap:var(--s3);padding-left:28px}
+.line{position:absolute;left:6px;top:0;bottom:0;width:2px;background:var(--accent);transform-origin:top}
+.steps .card{position:relative}
+.steps .card::before{content:"";position:absolute;left:-28px;top:20px;width:12px;height:12px;background:var(--accent);border-radius:50%}
+details{border-top:1px solid var(--ink)}
+details:last-child{border-bottom:1px solid var(--ink)}
+summary{cursor:pointer;padding:18px 0;font-family:var(--f);font-size:1.15rem;font-weight:700;list-style:none;min-height:48px;display:flex;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";margin-left:auto;font-size:1.5rem;color:var(--accent2);transition:transform .3s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding-bottom:1.1rem;color:var(--muted)}
-details[open] p{animation:op .4s}
+summary::after{content:"+";color:var(--accent);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:18px;color:var(--muted);animation:op .4s}
 @keyframes op{from{opacity:0;transform:translateY(-6px)}}
 .cg{display:grid;gap:var(--s4)}
-table{border-collapse:collapse;width:100%;margin:.6rem 0}
-td{padding:.35rem 0;border-bottom:1px solid #eadfcf}
-.ci p{margin-bottom:.8rem}
-.ci a{color:var(--accent);font-weight:600}
-iframe{width:100%;height:280px;border:0;border-radius:var(--r);margin-top:var(--s2)}
-form{background:var(--surface);border-radius:var(--r);padding:var(--s3);box-shadow:0 8px 28px rgba(35,48,46,.1);display:grid;gap:var(--s2);align-content:start}
-label{font-weight:600;display:grid;gap:.3rem}
-input,textarea{font:inherit;padding:.8rem 1rem;border:1.5px solid #cdbfa9;border-radius:14px;background:var(--bg);min-height:48px;width:100%}
-.hp{position:absolute;left:-9999px;opacity:0}
-#fm{font-weight:600;color:var(--accent)}
-.fin{background:var(--accent);color:#fff;text-align:center;border-radius:var(--r);padding:var(--s4) var(--s3)}
-.fin p{margin:var(--s2) auto var(--s3);max-width:50ch}
-.fin .btn{background:#fff;color:var(--accent)}
-.fin .pulse::after{border-color:#fff}
-footer{padding:var(--s4) 0;background:var(--ink);color:#f3ece0}
-footer .wrap{display:grid;gap:.6rem}
-footer a{color:#f3ece0}
-.mb{position:fixed;bottom:0;left:0;right:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem;background:rgba(250,245,236,.96);box-shadow:0 -4px 16px rgba(0,0,0,.1)}
-.mb .btn.o{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+table{border-collapse:collapse;width:100%;margin:var(--s2) 0}
+td{padding:6px 0;border-bottom:1px solid #ddd}
+td:last-child{text-align:right}
+iframe{width:100%;height:280px;border:1px solid var(--ink);margin-top:var(--s2)}
+form{background:var(--surface);padding:var(--s3);display:grid;gap:var(--s2);align-content:start}
+label{font-size:.9rem;font-weight:600;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px;border:1px solid var(--ink);background:#fff;min-height:48px;width:100%}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#fm{font-weight:600}
+.fin{background:var(--ink);color:#fff;text-align:center}
+.fin p{max-width:600px;margin:0 auto var(--s3);color:#ddd}
+.fin h2{margin-bottom:var(--s2)}
+.fin .btn{background:var(--accent)}
+footer{padding:var(--s4) 0;border-top:1px solid var(--ink);font-size:.9rem;color:var(--muted)}
+footer .wrap{display:grid;gap:8px}
+footer a{display:inline-block;padding:10px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-top:1px solid var(--ink)}
+.bar a{min-height:56px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600}
+.bar a:first-child{background:var(--accent);color:#fff}
 @media(min-width:768px){
-body{padding-bottom:0}.mb{display:none}nav{display:flex}
-.hg{grid-template-columns:1.1fr .9fr;align-items:center}
-.grid.g2{grid-template-columns:1fr 1fr}.grid.g3{grid-template-columns:repeat(3,1fr)}
-.gal{grid-template-columns:repeat(3,1fr)}
+body{padding-bottom:0}.bar{display:none}
+.run small{display:block}.pg{display:block}
+.grid.c2{grid-template-columns:1fr 1fr}.grid.c4{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:1fr 1fr}
 .cg{grid-template-columns:1fr 1fr}
-.steps{grid-template-columns:repeat(4,1fr)}
+.steps{grid-template-columns:1fr 1fr}
 }
-@media(min-width:1100px){section{padding:7rem 0}}
-@media(prefers-reduced-motion:reduce){.mt,.orb,.pulse::after{animation:none}html{scroll-behavior:auto}}
+@media(min-width:1100px){
+nav{display:flex}
+.hgrid{grid-template-columns:8fr 4fr;gap:var(--s4);align-items:end}
+.grid.c4{grid-template-columns:repeat(4,1fr)}
+.grid.c3{grid-template-columns:repeat(3,1fr)}
+.gal{grid-template-columns:repeat(3,1fr)}
+.steps{grid-template-columns:repeat(4,1fr);padding-left:0;padding-top:28px}
+.line{left:0;right:0;top:6px;bottom:auto;width:auto;height:2px;transform-origin:left}
+.steps .card::before{left:0;top:-28px}
+.hero-media{grid-template-columns:8fr 4fr;align-items:end}
+}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}html{scroll-behavior:auto}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dentist","name":"Стоматологія Vector Dental Clinic","address":{"@type":"PostalAddress","streetAddress":"проспект Науки, 80","addressLocality":"Київ","postalCode":"02000","addressCountry":"UA"},"telephone":"+380630639010","image":["https://gz0.googleusercontent.com/grass-cs/AABkmLeAebgWxPqWRgBTgLRK7x59LM3jj5r3A7Cra0qOloreMIzTiMN9nGqETi15s3YbdQrsOl8x2FqhtseR-B3lzOnXFj7kAz7nZo45YhJaobJt13bH50GgQso6PClvNb_SMZRYXASKBg=w411-h411-k-no"],"priceRange":"$$","aggregateRating":{"@type":"AggregateRating","ratingValue":"3.8","reviewCount":"20"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Юля Ш."},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"У кріслі почувалася комфортно, немає тієї лікарняної лякаючої атмосфери."},{"@type":"Review","author":{"@type":"Person","name":"Inesa D."},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Тут грає спокійна музика, уважно відносяться до пацієнтів. Якісне лікування та адекватні ціни."},{"@type":"Review","author":{"@type":"Person","name":"Ярослав Х."},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Пʼять років лікуюсь в даній клініці, дуже подобається, неймовірно професійній підхід."}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/p/Vector-Dental-Clinic-100087323024525"]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чи буде боляче лікувати зуби в клініці на проспекті Науки?","acceptedAnswer":{"@type":"Answer","text":"Пацієнти в Google відгуках описують лікування як безболісне та комфортне. Якщо ви боїтеся, скажіть про це при записі."}},{"@type":"Question","name":"Чи не призначать мені зайвого лікування?","acceptedAnswer":{"@type":"Answer","text":"Лікар пояснює, що саме потрібно і чому, а ви обираєте, як діяти далі."}},{"@type":"Question","name":"Скільки коштує лікування?","acceptedAnswer":{"@type":"Answer","text":"Вартість залежить від випадку, тому називаємо її після огляду, до початку лікування."}},{"@type":"Question","name":"Чи можна записатися на вихідні?","acceptedAnswer":{"@type":"Answer","text":"Так, клініка працює щодня з 09:00 до 19:00."}},{"@type":"Question","name":"Чи зручно дістатися з району проспекту Науки?","acceptedAnswer":{"@type":"Answer","text":"Клініка за адресою проспект Науки, 80, Київ."}},{"@type":"Question","name":"Рейтинг у Google 3.8 — чому?","acceptedAnswer":{"@type":"Answer","text":"У Google Maps 20 відгуків, і ми нічого не приховуємо. Прочитайте їх самі або зателефонуйте і запитайте лікаря напряму."}}]}</script>
 </head>
 <body>
-<header><div class="wrap hd">
+<header class="run">
+<div class="wrap">
 <a class="logo" href="#hero">Vector Dental Clinic</a>
-<nav><a href="#benefits">Переваги</a><a href="#services">Послуги</a><a href="#reviews">Відгуки</a><a href="#faq">Питання</a><a href="#contact">Контакти</a></nav>
-<a class="btn sm" href="tel:+380630639010">Подзвонити</a>
-</div></header>
-
-<section id="hero" class="hero"><div class="orb o1"></div><div class="orb o2"></div>
-<div class="wrap hg">
-<div>
-<span class="hook">Без страху і поспіху</span>
-<h1 id="h1">Стоматологія на проспекті Науки, де лікують спокійно і без болю</h1>
-<p class="sub">Лікуємо зуби так, щоб ви не напружувалися в кріслі: пояснюємо кожен крок і питаємо про самопочуття. Ми поруч, щодня з 09:00 до 19:00.</p>
-<a class="btn pulse" id="cta" href="tel:+380630639010">Зателефонувати і записатися</a>
-<span class="csub">Дзвінок безкоштовний, підберемо зручний час на цей тиждень</span>
-<p class="proof"><span class="st">★</span> 3.8 в Google · <a href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">20 відгуків</a> · щодня 09:00–19:00</p>
+<small>Випуск: Київ, пр. Науки, 80 · Щодня 09:00–19:00</small>
+<nav aria-label="Меню"><a href="#reviews">Відгуки</a><a href="#benefits">Переваги</a><a href="#services">Послуги</a><a href="#faq">Питання</a><a href="#contact">Контакти</a></nav>
+<span class="pg" id="pg" aria-hidden="true">01 / 06</span>
+<a class="btn" href="tel:+380630639010"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Дзвінок</a>
 </div>
+</header>
+<main>
+<section id="hero" data-pg="1">
+<div class="wrap">
+<div class="rule"></div>
+<span class="kick">Стоматологія · Київ</span>
+<div class="hgrid">
 <div>
-<div class="arch"><img src="https://gz0.googleusercontent.com/grass-cs/AABkmLeAebgWxPqWRgBTgLRK7x59LM3jj5r3A7Cra0qOloreMIzTiMN9nGqETi15s3YbdQrsOl8x2FqhtseR-B3lzOnXFj7kAz7nZo45YhJaobJt13bH50GgQso6PClvNb_SMZRYXASKBg=w411-h411-k-no" alt="Клініка Vector Dental Clinic на проспекті Науки" width="411" height="411" fetchpriority="high"></div>
-<div class="qc">«У кріслі почувалася комфортно» <small class="st">★★★★★</small><br><small>Юля Ш.</small></div>
+<span class="hook">Без страху крісла</span>
+<h1 id="h1">Лікування зубів у Києві, після якого <span class="ul">не страшно</span> повертатися</h1>
 </div>
-</div></section>
+<div class="side">
+<p>Vector Dental Clinic на проспекті Науки: пояснюємо кожен крок, питаємо про ваш комфорт і лікуємо так, щоб зберегти якомога більше власного зуба.</p>
+<a class="btn" id="cta" href="tel:+380630639010"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Зателефонувати й записатися</a>
+<div class="sub">Щодня з 9:00 до 19:00. Достатньо одного дзвінка.</div>
+<div class="proof">★ Google 3.8 · <a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&amp;query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">20 відгуків</a></div>
+</div>
+</div>
+<div class="hero-media">
+<figure class="hm"><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sc3US-vJPfim3vxPLYrdnHMyqbTBtKSs20uwx1CWEDC0VbkesNdz3JSNWvwxtxVYmlY3Z2MzuRXjBqWGVK95iUO1Dz0Cb_K26om_2ff4k5pivS6ra7w1n06kdWWoJuSL3w26TT7w=w1920-h1080-k-no" alt="Прийом у клініці Vector Dental Clinic на проспекті Науки, 80" width="1920" height="1080" fetchpriority="high"></div><figcaption>Фото 1 — прийом на проспекті Науки, 80</figcaption></figure>
+<blockquote class="pull hm">«все безболісно і комфортно»<br><small style="font-style:normal;font-size:.85rem;color:var(--muted)">— з відгуку Юлі Ш.</small></blockquote>
+</div>
+</div>
+</section>
+<div class="mq" aria-hidden="true"><div><span>Терапія</span><b>★</b><span>Гігієна</span><b>★</b><span>Пародонт</span><b>★</b><span>Хірургія</span><b>★</b><span>Протезування</span><b>★</b><span>Естетика</span><b>★</b><span>Google 3.8 · 20 відгуків</span><b>★</b><span>Терапія</span><b>★</b><span>Гігієна</span><b>★</b><span>Пародонт</span><b>★</b><span>Хірургія</span><b>★</b><span>Протезування</span><b>★</b><span>Естетика</span><b>★</b><span>Google 3.8 · 20 відгуків</span><b>★</b></div></div>
 
-<div class="mq" aria-label="Цитати з відгуків"><div class="mt">
-<span>«Все безболісно і комфортно» — Юля Ш. <b class="st">★★★★★</b></span>
-<span>«Грає спокійна музика, це викликає довіру» — Inesa D. <b class="st">★★★★★</b></span>
-<span>«Безболісне лікування, та гарний настрій» — Ярослав Х. <b class="st">★★★★★</b></span>
-<span>«Адекватні ціни» — Inesa D. <b class="st">★★★★★</b></span>
-<span>«Все безболісно і комфортно» — Юля Ш. <b class="st">★★★★★</b></span>
-<span>«Грає спокійна музика, це викликає довіру» — Inesa D. <b class="st">★★★★★</b></span>
-<span>«Безболісне лікування, та гарний настрій» — Ярослав Х. <b class="st">★★★★★</b></span>
-<span>«Адекватні ціни» — Inesa D. <b class="st">★★★★★</b></span>
-</div></div>
+<section id="reviews" data-pg="2">
+<div class="wrap">
+<div class="rule"></div>
+<h2>Що пишуть пацієнти</h2>
+<div class="grid c3">
+<article class="quote card"><p>Дякую велике за лікування, дуже задоволена, все безболісно і комфортно! У кріслі почувалася комфортно, немає тієї лікарняної лякаючої атмосфери і в процесі лікування цікавляться самопочуттям та моїм комфортом…</p><div class="st" aria-label="5 зірок">★★★★★</div><cite>Юля Ш.</cite><a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&amp;query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">Відгук з Google</a></article>
+<article class="quote card"><p>Хороша стоматологія. Ввічливий та уважний персонал. На всі мої питання я отримала чіткі відповіді. Зазвичай дуже хвилююсь і боюсь походів у стоматологію, але тут грає спокійна музика, уважно відносяться до пацієнтів…</p><div class="st" aria-label="5 зірок">★★★★★</div><cite>Inesa D.</cite><a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&amp;query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">Відгук з Google</a></article>
+<article class="quote card"><p>Пʼять років лікуюсь в даній клініці, дуже подобається, неймовірно професійній підхід, направлений саме на збереження природного здоровʼя і цілісності зубів, недорогі ціні, якісні матеріали, та інформативне пояснення…</p><div class="st" aria-label="5 зірок">★★★★★</div><cite>Ярослав Х.</cite><a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&amp;query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">Відгук з Google</a></article>
+</div>
+</div>
+</section>
 
-<section id="reviews" class="alt"><div class="wrap">
-<h2>Записки від пацієнтів</h2>
-<div class="grid g3">
-<div class="note rv"><div class="st">★★★★★</div><p>Дякую велике за лікування, дуже задоволена, все безболісно і комфортно! У кріслі почувалася комфортно, немає тієї лікарняної лякаючої атмосфери…</p><small>Юля Ш. · <a href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">Відгук з Google</a></small></div>
-<div class="note rv"><div class="st">★★★★★</div><p>Зазвичай дуже хвилююсь і боюсь походів у стоматологію, але тут грає спокійна музика, уважно відносяться до пацієнтів. Це все заспокоює і викликає довіру…</p><small>Inesa D. · <a href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">Відгук з Google</a></small></div>
-<div class="note rv"><div class="st">★★★★★</div><p>Пʼять років лікуюсь в даній клініці, дуже подобається, неймовірно професійній підхід, направлений саме на збереження природного здоровʼя і цілісності зубів…</p><small>Ярослав Х. · <a href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">Відгук з Google</a></small></div>
-</div></div></section>
+<section id="benefits" data-pg="3">
+<div class="wrap">
+<div class="rule"></div>
+<h2>Чому тут спокійно</h2>
+<div class="grid c4">
+<div class="card"><span class="num">I</span><h3>Спокійна атмосфера замість лікарняної</h3><p>Пацієнти пишуть про спокійну музику і небайдужу увагу до самопочуття в кріслі. Якщо ви боїтеся стоматолога, скажіть про це одразу.</p></div>
+<div class="card"><span class="num">II</span><h3>Відповіді на всі запитання</h3><p>Лікар пояснює, що знайшов, що пропонує і навіщо. Ви вирішуєте, маючи повну інформацію, а не під тиском.</p></div>
+<div class="card"><span class="num">III</span><h3>Підхід на збереження власних зубів</h3><p>Пацієнт, який лікується тут п’ять років, відзначає акцент на збереженні природного здоров’я і цілісності зубів.</p></div>
+<div class="card"><span class="num">IV</span><h3>Поруч із домом, щодня до 19:00</h3><p>Проспект Науки, 80. Працюємо сім днів на тиждень з 9:00 до 19:00, тож візит легко вписати у ваш графік.</p></div>
+</div>
+</div>
+</section>
 
-<section id="benefits"><div class="wrap">
-<h2>Чому тут не страшно</h2>
-<div class="grid g2">
-<div class="card rv"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg><h3>Лікування без болю і напруги</h3><p>Пацієнти пишуть, що лікування проходить безболісно, а лікар у процесі цікавиться самопочуттям. Скажіть, що вас турбує, і ми підлаштуємося.</p></div>
-<div class="card rv"><svg class="ic" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm11-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg><h3>Спокійна атмосфера замість лікарняної</h3><p>У кабінеті грає тиха музика, персонал уважний і ввічливий. Якщо ви хвилюєтеся перед візитом, це помітять і допоможуть.</p></div>
-<div class="card rv"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-12 7l-5 1 1-5a8 8 0 1 1 16-3z"/></svg><h3>Чіткі пояснення перед лікуванням</h3><p>Ви отримуєте відповіді на всі питання до початку роботи. Лікар розповідає, що робитиме і навіщо, щоб не було несподіванок.</p></div>
-<div class="card rv"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg><h3>Підхід на збереження власних зубів</h3><p>Пацієнт, який лікується в нас п'ять років, відзначає акцент на збереженні природного здоров'я й цілісності зубів. Запропонуємо найменш інвазивний варіант, який підходить у вашому випадку.</p></div>
-</div></div></section>
-
-<section id="services" class="alt"><div class="wrap">
+<section id="services" data-pg="4">
+<div class="wrap">
+<div class="rule"></div>
 <h2>Послуги</h2>
-<div class="grid g3">
-<div class="card rv"><h3>Лікування зубів</h3><p>Терапевтична стоматологія: лікування карієсу та його наслідків.</p></div>
-<div class="card rv"><h3>Професійна гігієна</h3><p>Чистка порожнини рота та рекомендації щодо щоденного догляду.</p></div>
-<div class="card rv"><h3>Лікування ясен і пародонту</h3><p>Допомога, якщо ясна кровоточать або болять.</p></div>
-<div class="card rv"><h3>Хірургічна стоматологія</h3><p>Хірургічні втручання, коли зуб не вдається зберегти.</p></div>
-<div class="card rv"><h3>Протезування</h3><p>Відновлення зубів протезами з підбором під ваш випадок.</p></div>
-<div class="card rv"><h3>Естетична стоматологія</h3><p>Відновлення форми й вигляду зубів.</p></div>
+<div class="grid c3">
+<div class="card"><h3>Терапевтична стоматологія</h3><p>Лікування карієсу та його наслідків із акцентом на збереження зуба.</p></div>
+<div class="card"><h3>Гігієна порожнини рота</h3><p>Професійне чищення і поради щодо щоденного догляду.</p></div>
+<div class="card"><h3>Лікування ясен і пародонту</h3><p>Допомога, якщо ясна кровоточать, болять чи запалені.</p></div>
+<div class="card"><h3>Хірургічна стоматологія</h3><p>Хірургічні втручання, коли зуб неможливо зберегти іншим способом.</p></div>
+<div class="card"><h3>Протезування</h3><p>Відновлення зубів і жувальної функції після втрат чи руйнування.</p></div>
+<div class="card"><h3>Естетична стоматологія</h3><p>Корекція вигляду усмішки з урахуванням природної форми ваших зубів.</p></div>
 </div>
-<p class="sub">Вартість уточнюйте: називаємо її після огляду, до початку лікування.</p>
-</div></section>
+<p class="sub">Вартість уточнюйте за телефоном — лікар пояснить план і ціну до початку лікування.</p>
+</div>
+</section>
 
-<section id="gallery"><div class="wrap">
+<section id="gallery">
+<div class="wrap">
+<div class="rule"></div>
 <h2>Клініка зсередини</h2>
 <div class="gal">
-<div><img loading="lazy" decoding="async" width="1920" height="1080" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sc3US-vJPfim3vxPLYrdnHMyqbTBtKSs20uwx1CWEDC0VbkesNdz3JSNWvwxtxVYmlY3Z2MzuRXjBqWGVK95iUO1Dz0Cb_K26om_2ff4k5pivS6ra7w1n06kdWWoJuSL3w26TT7w=w1920-h1080-k-no" alt="Інтер'єр клініки Vector Dental Clinic"></div>
-<div><img loading="lazy" decoding="async" width="1920" height="1080" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHylET8ybbD1LxlaHq99VsgqkrJxbs80ItCoPtO7-zaUGXmRmeTGHZB2Ermouw4zIJjJp4pN2oi1YwbBtn8s9BUoH-rr0oMit81wFHSxb6eSYTI3Se5LGKP3SvTIVdNd51Kf6n3A=w1920-h1080-k-no" alt="Стоматологічний кабінет"></div>
-<div><img loading="lazy" decoding="async" width="1920" height="1080" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qt7UINOsPUHR00x1mYKhclYNjIt-Bhu797r28lZ18-9gxKfEegiXQrx0HgB2qbfqUuWiDo2v76UgnCC2V_s3sRhp4Wcsc_RUoI7vMMQQGq5LqEhyEriq2He6xHIhg6v15i5yfP=w1920-h1080-k-no" alt="Приймальна клініки"></div>
-<div><img loading="lazy" decoding="async" width="1920" height="1080" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THeHWNSGKjMG3uDT7Yyf8z9mcU8fgphHB-b80vOJq2CSZWPxbS8TEhwRL7n-EI1mBaufksUOOiL1HS3chsePxWe6aYZL3VYEfk-eB5JJz29korN21H9q91v8etE-6sHHZTJzm0KQ=w1920-h1080-k-no" alt="Робоче місце лікаря"></div>
-<div><img loading="lazy" decoding="async" width="1920" height="1080" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6gPJz2XoboLAqIWsdA-Q_gz0GT3SI5bandkHUtJ_8STuT1pHR6dtDYUAPUWb_l7vQrBgE6oJI7epxuOMiL-qUjYW6_J_i3gR3xMZmz6tkHQBeGz_i8bw_KuvDapqhnAlZHXiN=w1920-h1080-k-no" alt="Кабінет Vector Dental Clinic"></div>
-<div><img loading="lazy" decoding="async" width="1920" height="1080" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-lrKP4T73AaEJ8wRPf7Jd9FSf2BAEPh9QyvkTkCsoVmAVyOuJimmUf3jnCT-7WKLqwgl4OMpPc1cxfIQBFLx6vBf0mfvfZfeKLqr4NaFeLJYC8YQm5RXxIr41qgXFg5zzw_Rspg=w1920-h1080-k-no" alt="Зона очікування клініки"></div>
-</div></div></section>
+<figure><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SHylET8ybbD1LxlaHq99VsgqkrJxbs80ItCoPtO7-zaUGXmRmeTGHZB2Ermouw4zIJjJp4pN2oi1YwbBtn8s9BUoH-rr0oMit81wFHSxb6eSYTI3Se5LGKP3SvTIVdNd51Kf6n3A=w1920-h1080-k-no" alt="Інтер’єр клініки Vector Dental Clinic" width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption>Фото 2 — кабінет</figcaption></figure>
+<figure><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qt7UINOsPUHR00x1mYKhclYNjIt-Bhu797r28lZ18-9gxKfEegiXQrx0HgB2qbfqUuWiDo2v76UgnCC2V_s3sRhp4Wcsc_RUoI7vMMQQGq5LqEhyEriq2He6xHIhg6v15i5yfP=w1920-h1080-k-no" alt="Робоче місце лікаря у клініці" width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption>Фото 3 — робоче місце</figcaption></figure>
+<figure><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THeHWNSGKjMG3uDT7Yyf8z9mcU8fgphHB-b80vOJq2CSZWPxbS8TEhwRL7n-EI1mBaufksUOOiL1HS3chsePxWe6aYZL3VYEfk-eB5JJz29korN21H9q91v8etE-6sHHZTJzm0KQ=w1920-h1080-k-no" alt="Простір клініки Vector Dental Clinic" width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption>Фото 4 — простір клініки</figcaption></figure>
+<figure><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T6gPJz2XoboLAqIWsdA-Q_gz0GT3SI5bandkHUtJ_8STuT1pHR6dtDYUAPUWb_l7vQrBgE6oJI7epxuOMiL-qUjYW6_J_i3gR3xMZmz6tkHQBeGz_i8bw_KuvDapqhnAlZHXiN=w1920-h1080-k-no" alt="Кабінет стоматолога" width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption>Фото 5 — кабінет лікаря</figcaption></figure>
+<figure><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-lrKP4T73AaEJ8wRPf7Jd9FSf2BAEPh9QyvkTkCsoVmAVyOuJimmUf3jnCT-7WKLqwgl4OMpPc1cxfIQBFLx6vBf0mfvfZfeKLqr4NaFeLJYC8YQm5RXxIr41qgXFg5zzw_Rspg=w1920-h1080-k-no" alt="Зона прийому пацієнтів" width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption>Фото 6 — зона прийому</figcaption></figure>
+<figure><div class="frame"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tgm47XODoQEguX8FOqd6vx6xwwpCL8TLQl_HUlf7N6si62VfNQIqTG6TYzl6IPibCPJ2rEOSizMghyFOH1tTo-jzvj0GnhatZs1RcvQy0T78NC_7lNJjepwvQhKEd-qWz4awZJ=w1920-h1080-k-no" alt="Стоматологічне крісло у клініці" width="1920" height="1080" loading="lazy" decoding="async"></div><figcaption>Фото 7 — крісло</figcaption></figure>
+</div>
+</div>
+</section>
 
-<section id="process" class="alt"><div class="wrap">
-<h2>Як усе проходить</h2>
-<div class="line"><i id="pl"></i></div>
-<ol class="steps">
-<li class="rv"><b>1</b><h3>Телефонуєте нам</h3><p>Коротко опишіть, що турбує. Підберемо день і час, щодня з 09:00 до 19:00.</p></li>
-<li class="rv"><b>2</b><h3>Приходите на проспект Науки, 80</h3><p>Лікар оглядає зуби й пояснює, що бачить, простою мовою.</p></li>
-<li class="rv"><b>3</b><h3>Узгоджуємо план лікування</h3><p>Обговорюємо варіанти та вартість. Ви вирішуєте, з чого почати.</p></li>
-<li class="rv"><b>4</b><h3>Лікуємося комфортно</h3><p>Працюємо без поспіху, питаємо про самопочуття, ви можете попросити паузу.</p></li>
-</ol></div></section>
+<section id="process" data-pg="5">
+<div class="wrap">
+<div class="rule"></div>
+<h2>Як проходить візит</h2>
+<div class="steps">
+<div class="line" id="pl"></div>
+<div class="card"><span class="num">01</span><h3>Телефонуєте</h3><p>Коротко опишіть, що турбує, і домовтеся про зручний час.</p></div>
+<div class="card"><span class="num">02</span><h3>Огляд і розмова</h3><p>Лікар оглядає, пояснює, що знайшов, і відповідає на ваші запитання.</p></div>
+<div class="card"><span class="num">03</span><h3>Погоджуємо план</h3><p>Ви дізнаєтеся, що і в якій послідовності лікувати. Рішення за вами.</p></div>
+<div class="card"><span class="num">04</span><h3>Лікування в комфорті</h3><p>Під час процедури лікар цікавиться вашим самопочуттям, а ви можете попросити паузу.</p></div>
+</div>
+</div>
+</section>
 
-<section id="faq"><div class="wrap">
-<h2>Часті питання</h2>
-<details><summary>Чи буде боляче лікувати зуби в клініці на проспекті Науки?</summary><p>Пацієнти в Google відгуках описують лікування як безболісне та комфортне. Якщо ви боїтеся, скажіть про це при записі, і лікар врахує це з першої хвилини.</p></details>
-<details><summary>Чи не призначать мені зайвого лікування?</summary><p>Лікар пояснює, що саме потрібно і чому, а ви обираєте, як діяти далі. Пацієнт із п'ятирічним стажем у клініці відзначає підхід, спрямований на збереження власних зубів.</p></details>
-<details><summary>Скільки коштує лікування?</summary><p>Вартість залежить від випадку, тому називаємо її після огляду, до початку лікування. Пацієнти в відгуках описують ціни як адекватні.</p></details>
-<details><summary>Чи можна записатися на вихідні?</summary><p>Так, клініка працює щодня з 09:00 до 19:00, включно з суботою та неділею.</p></details>
-<details><summary>Чи зручно дістатися з району проспекту Науки?</summary><p>Клініка за адресою проспект Науки, 80, Київ. Одна з пацієнток обрала її саме тому, що вона поруч із домом, і залишилася задоволена.</p></details>
-<details><summary>Рейтинг у Google 3.8 — чому?</summary><p>У Google Maps 20 відгуків, і ми нічого не приховуємо. Ви можете прочитати їх самі за посиланням на сторінці та вирішити. Якщо маєте сумніви, зателефонуйте і запитайте лікаря напряму.</p></details>
-</div></section>
+<section id="faq" data-pg="6">
+<div class="wrap">
+<div class="rule"></div>
+<h2>Часті запитання</h2>
+<details><summary>Я дуже боюся стоматологів. Мені тут буде комфортно?</summary><p>Пацієнти клініки на проспекті Науки пишуть, що лікування було безболісним, а персонал цікавився їхнім комфортом. Скажіть про страх під час дзвінка, і лікар врахує це.</p></details>
+<details><summary>Де знаходиться клініка в Києві?</summary><p>Проспект Науки, 80, Київ, 02000. Зручно, якщо ви живете або працюєте поблизу.</p></details>
+<details><summary>Коли ви працюєте?</summary><p>За даними Google Maps, щодня з 9:00 до 19:00, включно з вихідними. Краще зателефонувати заздалегідь і домовитися про час.</p></details>
+<details><summary>Чи пояснюють лікарі, що саме вони роблять?</summary><p>Так. Пацієнти відзначають чіткі відповіді на запитання та інформативні пояснення. Ви знатимете, що лікують і чому.</p></details>
+<details><summary>Чи можна записатися, якщо болить зуб?</summary><p>Так, зателефонуйте й опишіть біль. Ми підкажемо найближчий вільний час у клініці на проспекті Науки.</p></details>
+<details><summary>Чи можна дізнатися вартість до лікування?</summary><p>Так, запитайте про це під час дзвінка або на огляді. Лікар пояснить план і вартість до початку лікування. Пацієнти називають ціни адекватними.</p></details>
+</div>
+</section>
 
-<section id="contact" class="alt"><div class="wrap cg">
-<div class="ci">
+<section id="contact">
+<div class="wrap">
+<div class="rule"></div>
 <h2>Контакти</h2>
-<p><a href="https://www.google.com/maps/search/?api=1&query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">проспект Науки, 80, Київ, 02000</a></p>
+<div class="cg">
+<div>
+<p><a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20Vector%20Dental%20Clinic&amp;query_place_id=ChIJn5JfvkXH1EARK7-rNyjXEMo">проспект Науки, 80, Київ, 02000</a></p>
 <p><a href="tel:+380630639010">+380 63 063 90 10</a></p>
-<table>
-<tr><td>Понеділок</td><td>09:00–19:00</td></tr><tr><td>Вівторок</td><td>09:00–19:00</td></tr><tr><td>Середа</td><td>09:00–19:00</td></tr><tr><td>Четвер</td><td>09:00–19:00</td></tr><tr><td>Пʼятниця</td><td>09:00–19:00</td></tr><tr><td>Субота</td><td>09:00–19:00</td></tr><tr><td>Неділя</td><td>09:00–19:00</td></tr>
-</table>
-<p><a href="https://www.facebook.com/p/Vector-Dental-Clinic-100087323024525">Facebook</a></p>
-<iframe title="Карта: Vector Dental Clinic, проспект Науки, 80, Київ" loading="lazy" src="https://maps.google.com/maps?q=%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9D%D0%B0%D1%83%D0%BA%D0%B8%2C%2080%2C%20%D0%9A%D0%B8%D1%97%D0%B2%2C%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%2C%2002000&output=embed"></iframe>
+<table><tbody><tr><td>Понеділок</td><td>09:00–19:00</td></tr><tr><td>Вівторок</td><td>09:00–19:00</td></tr><tr><td>Середа</td><td>09:00–19:00</td></tr><tr><td>Четвер</td><td>09:00–19:00</td></tr><tr><td>П’ятниця</td><td>09:00–19:00</td></tr><tr><td>Субота</td><td>09:00–19:00</td></tr><tr><td>Неділя</td><td>09:00–19:00</td></tr></tbody></table>
+<p><a href="https://www.facebook.com/p/Vector-Dental-Clinic-100087323024525" rel="noopener">Facebook</a></p>
+<iframe src="https://maps.google.com/maps?q=%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9D%D0%B0%D1%83%D0%BA%D0%B8%2C%2080%2C%20%D0%9A%D0%B8%D1%97%D0%B2&amp;output=embed" loading="lazy" title="Карта: Vector Dental Clinic, проспект Науки, 80"></iframe>
 </div>
 <form id="lead-form">
-<h2>Залишити заявку</h2>
-<label>Ім'я<input name="name" required autocomplete="name"></label>
+<h3>Залишити заявку</h3>
+<label>Ім’я<input name="name" required autocomplete="name"></label>
 <label>Телефон<input name="phone" type="tel" inputmode="tel" required autocomplete="tel"></label>
 <label>Повідомлення<textarea name="message" rows="3"></textarea></label>
 <input type="hidden" name="lead_id" value="LMX7B3CRG1">
-<input type="hidden" name="page" value="">
-<input class="hp" type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button class="btn" type="submit">Записатися</button>
+<input type="hidden" name="page" id="page">
+<div class="hp"><input name="company_url" tabindex="-1" autocomplete="off"></div>
+<button class="btn" type="submit" id="sb">Записатися</button>
 <p id="fm" role="status"></p>
 </form>
-</div></section>
+</div>
+</div>
+</section>
 
-<section><div class="wrap"><div class="fin">
-<h2>Лікуйте зуби без страху</h2>
-<p>Зателефонуйте, і ми підберемо зручний час у Києві на проспекті Науки, 80. Працюємо щодня з 09:00 до 19:00.</p>
-<a class="btn pulse" href="tel:+380630639010">Зателефонувати і записатися</a>
-</div></div></section>
-
-<footer><div class="wrap">
+<section class="fin" id="final">
+<div class="wrap">
+<h2>Лікування зубів без страху в Києві</h2>
+<p>Зателефонуйте в Vector Dental Clinic на проспекті Науки, 80. Розкажіть, що турбує, і ми підберемо зручний час. Щодня з 9:00 до 19:00.</p>
+<a class="btn" href="tel:+380630639010">Зателефонувати й записатися</a>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
 <strong>Стоматологія Vector Dental Clinic</strong>
-<span>проспект Науки, 80, Київ, 02000</span>
+<span>проспект Науки, 80, Київ, Україна, 02000</span>
 <a href="tel:+380630639010">+380 63 063 90 10</a>
-<a href="https://www.facebook.com/p/Vector-Dental-Clinic-100087323024525">Facebook</a>
+<a href="https://www.facebook.com/p/Vector-Dental-Clinic-100087323024525" rel="noopener">Facebook</a>
 <span>© <span id="yr">2025</span> Vector Dental Clinic</span>
-</div></footer>
-
-<div class="mb"><a class="btn" href="tel:+380630639010">Подзвонити</a><a class="btn o" href="#contact">Записатися</a></div>
-
+</div>
+</footer>
+<div class="bar"><a href="tel:+380630639010">Подзвонити</a><a href="#contact">Записатися</a></div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dentist","name":"Стоматологія Vector Dental Clinic","address":{"@type":"PostalAddress","streetAddress":"проспект Науки, 80","addressLocality":"Київ","postalCode":"02000","addressCountry":"UA"},"telephone":"+380630639010","image":["https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sc3US-vJPfim3vxPLYrdnHMyqbTBtKSs20uwx1CWEDC0VbkesNdz3JSNWvwxtxVYmlY3Z2MzuRXjBqWGVK95iUO1Dz0Cb_K26om_2ff4k5pivS6ra7w1n06kdWWoJuSL3w26TT7w=w1920-h1080-k-no"],"priceRange":"$$","aggregateRating":{"@type":"AggregateRating","ratingValue":"3.8","reviewCount":"20"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Юля Ш."},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Дякую велике за лікування, дуже задоволена, все безболісно і комфортно!"},{"@type":"Review","author":{"@type":"Person","name":"Inesa D."},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"На всі мої питання я отримала чіткі відповіді."},{"@type":"Review","author":{"@type":"Person","name":"Ярослав Х."},"reviewRating":{"@type":"Rating","ratingValue":"5"},"reviewBody":"Пʼять років лікуюсь в даній клініці, дуже подобається."}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"19:00"}],"sameAs":["https://www.facebook.com/p/Vector-Dental-Clinic-100087323024525"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Я дуже боюся стоматологів. Мені тут буде комфортно?","acceptedAnswer":{"@type":"Answer","text":"Пацієнти пишуть, що лікування було безболісним, а персонал цікавився їхнім комфортом. Скажіть про страх під час дзвінка."}},{"@type":"Question","name":"Де знаходиться клініка в Києві?","acceptedAnswer":{"@type":"Answer","text":"Проспект Науки, 80, Київ, 02000."}},{"@type":"Question","name":"Коли ви працюєте?","acceptedAnswer":{"@type":"Answer","text":"За даними Google Maps, щодня з 9:00 до 19:00."}},{"@type":"Question","name":"Чи пояснюють лікарі, що саме вони роблять?","acceptedAnswer":{"@type":"Answer","text":"Так. Пацієнти відзначають чіткі відповіді та інформативні пояснення."}},{"@type":"Question","name":"Чи можна записатися, якщо болить зуб?","acceptedAnswer":{"@type":"Answer","text":"Так, зателефонуйте й опишіть біль."}},{"@type":"Question","name":"Чи можна дізнатися вартість до лікування?","acceptedAnswer":{"@type":"Answer","text":"Так, лікар пояснить план і вартість до початку лікування."}}]}</script>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
+document.getElementById('page').value=location.href;
 document.getElementById('yr').textContent=new Date().getFullYear();
-var f=document.getElementById('lead-form'),m=document.getElementById('fm');
-f.elements.page.value=location.href;
-f.addEventListener('submit',function(e){
-e.preventDefault();var b=f.querySelector('button');b.disabled=true;m.textContent='';
-fetch('https://n8n.empai.store/webhook/site-lead',{method:'POST',body:new URLSearchParams(new FormData(f))})
-.then(function(r){if(!r.ok)throw 0;f.reset();f.elements.page.value=location.href;m.textContent='Дякуємо! Ми зателефонуємо найближчим часом.'})
-.catch(function(){m.innerHTML='Не вдалося надіслати. Зателефонуйте: <a href="tel:+380630639010">+380 63 063 90 10</a>'})
-.finally(function(){b.disabled=false})});
-if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var mob=matchMedia('(max-width:767px)').matches;
-if(window.ScrollTrigger)gsap.registerPlugin(ScrollTrigger);
-var h=document.getElementById('h1'),words=h.textContent.trim().split(' ');
-h.innerHTML=words.map(function(w){return '<span class="w">'+w+'</span>'}).join(' ');
-gsap.from('#h1 .w',{y:30,opacity:0,duration:mob?.5:.9,stagger:.06,ease:'power2.out'});
-gsap.from('.hook,.sub,#cta,.csub,.proof,.arch,.qc',{y:20,opacity:0,duration:.8,stagger:.12,delay:.3});
-if(!window.ScrollTrigger)return;
-gsap.utils.toArray('.rv').forEach(function(el,i){
-gsap.from(el,{y:30,opacity:0,duration:mob?.5:.8,delay:(i%3)*.08,scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
-gsap.from('#pl',{scaleX:0,ease:'none',scrollTrigger:{trigger:'#process',start:'top 70%',end:'bottom 70%',scrub:true}});
-if(!mob){gsap.to('.o1',{y:120,scrollTrigger:{trigger:'#hero',scrub:true}});
+var f=document.getElementById('lead-form'),m=document.getElementById('fm'),b=document.getElementById('sb');
+f.addEventListener('submit',function(e){e.preventDefault();b.disabled=true;m.textContent='';
+fetch('https://n8n.empai.store/webhook/site-lead',{method:'POST',body:new URLSearchParams(new FormData(f))}).then(function(r){if(!r.ok)throw 0;f.reset();m.textContent='Дякуємо! Ми зателефонуємо найближчим часом.';b.disabled=false}).catch(function(){m.innerHTML='Не вдалося надіслати. Зателефонуйте: <a href="tel:+380630639010">+380 63 063 90 10</a>';b.disabled=false})});
+var secs=document.querySelectorAll('[data-pg]'),pg=document.getElementById('pg');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)pg.textContent='0'+x.target.dataset.pg+' / 06'})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){io.observe(s)})}
+if(!window.gsap||!window.ScrollTrigger)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+gsap.registerPlugin(ScrollTrigger);
+var mob=matchMedia('(max-width:767px)').matches,d=mob?.5:.9;
+var h=document.getElementById('h1');
+(function split(n){Array.prototype.slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var fr=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){fr.appendChild(document.createTextNode(' '))}else{var w=document.createElement('span');w.className='w';var i=document.createElement('span');i.textContent=t;w.appendChild(i);fr.appendChild(w)}});n.replaceChild(fr,c)}else if(c.nodeType===1)split(c)})})(h);
+gsap.from('#h1 .w>span',{yPercent:110,duration:d,stagger:.07,ease:'power3.out'});
+gsap.from('.hook,.side>*,.hm',{opacity:0,y:20,duration:d,stagger:.12,delay:.3});
+gsap.utils.toArray('.rule').forEach(function(r){gsap.from(r,{scaleX:0,duration:1.1,ease:'power2.out',scrollTrigger:{trigger:r,start:'top 90%',once:true}})});
+gsap.utils.toArray('section h2').forEach(function(t){gsap.from(t,{yPercent:40,opacity:0,duration:d,ease:'power3.out',scrollTrigger:{trigger:t,start:'top 90%',once:true}})});
+['#reviews .card','#benefits .card','#services .card','#process .card','.gal figure'].forEach(function(s){gsap.from(s,{opacity:0,y:30,duration:d,stagger:.1,scrollTrigger:{trigger:s,start:'top 88%',once:true}})});
+if(!mob){
+gsap.from('#pl',{scaleX:matchMedia('(min-width:1100px)').matches?0:1,scaleY:matchMedia('(min-width:1100px)').matches?1:0,ease:'none',scrollTrigger:{trigger:'#process',start:'top 70%',end:'bottom 80%',scrub:true}});
 var c=document.getElementById('cta');
 c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect();gsap.to(c,{x:(e.clientX-r.left-r.width/2)*.2,y:(e.clientY-r.top-r.height/2)*.3,duration:.3})});
-c.addEventListener('mouseleave',function(){gsap.to(c,{x:0,y:0,duration:.5})})}
+c.addEventListener('mouseleave',function(){gsap.to(c,{x:0,y:0,duration:.4})});
+}
 });
 </script>
 </body>
