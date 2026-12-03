@@ -2,372 +2,196 @@
 <html lang="uk">
 <head>
 <meta name="robots" content="noindex, nofollow">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FDENTIST Life — стоматологія Київ | Сімейна клініка</title>
-<meta name="description" content="Сімейна стоматологія FDENTIST Life у Києві на Туманяна, 15А: профілактика, імплантація, естетична стоматологія для дорослих і дітей. Запишіться за дзвінком!">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="FDENTIST Life — стоматологія Київ | Сімейна клініка">
-<meta property="og:description" content="Сімейна стоматологія у Києві: профілактика, імплантація, естетична стоматологія для дорослих і дітей. Вул. Ованеса Туманяна, 15А.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FDENTIST Life — стоматологія Київ | Запис на прийом</title>
+<meta name="description" content="Сімейна стоматологія FDENTIST Life у Києві: профілактика карієсу, імплантація, естетична стоматологія для дорослих і дітей. Телефонуйте та записуйтесь!">
+<meta property="og:title" content="FDENTIST Life — стоматологія Київ">
+<meta property="og:description" content="Сімейна стоматологія для дорослих і дітей: профілактика, імплантація, естетика. Запис за телефоном 098 022 00 99.">
 <meta property="og:image" content="https://images.pexels.com/photos/6629405/pexels-photo-6629405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
-<meta name="theme-color" content="#0f766e">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap&subset=cyrillic" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
-<style>
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Manrope', system-ui, sans-serif; }
-  .font-display { font-family: 'Playfair Display', Georgia, serif; }
-  section[id] { scroll-margin-top: 80px; }
-  details summary::-webkit-details-marker { display: none; }
-  details[open] .chev { transform: rotate(180deg); }
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Manrope','sans-serif'],serif:['Playfair Display','serif']}}}}</script>
+<style type="text/tailwindcss">
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:5rem}
+@layer components{
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-4 font-bold transition duration-300 hover:-translate-y-0.5}
+.btn-p{@apply btn bg-teal-700 text-white shadow-lg shadow-teal-700/30 hover:bg-teal-800}
+.btn-w{@apply btn bg-white text-teal-900 hover:bg-teal-50}
+.btn-o{@apply btn border-2 border-teal-700 text-teal-800 hover:bg-teal-50}
+.card{@apply rounded-2xl bg-white p-7 shadow-lg shadow-slate-200/70 ring-1 ring-slate-100 transition duration-300 hover:-translate-y-1 hover:shadow-xl}
+.ico{@apply mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-700}
+.ico svg,.ic{@apply h-6 w-6 fill-none stroke-current}
+.ico svg,.ic{stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sec{@apply mx-auto max-w-6xl px-5 py-16 md:py-24}
+.h2{@apply font-serif text-3xl font-bold text-slate-900 md:text-4xl}
+.faq{@apply rounded-2xl bg-white p-5 shadow ring-1 ring-slate-100}
+.faq summary{@apply cursor-pointer font-bold text-slate-900}
+.faq p{@apply mt-3 text-slate-600}
+}
 </style>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Dentist",
-  "name": "FDENTIST Life",
-  "description": "Сімейна стоматологічна клініка в Києві: профілактика карієсу, імплантація, естетична стоматологія для дорослих і дітей.",
-  "image": "https://images.pexels.com/photos/6629405/pexels-photo-6629405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-  "telephone": "+380980220099",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "вул. Ованеса Туманяна, 15А",
-    "addressLocality": "Київ",
-    "addressCountry": "UA"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Чи приймаєте ви дітей?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Так. FDENTIST Life надає сімейні стоматологічні послуги як для дорослих, так і для дітей. Деталі прийому уточнюйте за телефоном 098 022 00 99."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Як записатися на прийом у стоматологію в Києві?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Зателефонуйте за номером 098 022 00 99 — адміністратор підбере зручний час візиту. Клініка розташована за адресою: вул. Ованеса Туманяна, 15А, Київ."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Скільки коштує лікування?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Вартість залежить від конкретної ситуації та обсягу робіт, тому її уточнюйте за телефоном або під час консультації. Після огляду лікар пояснює план лікування."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Чи виконується імплантація зубів?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Так, імплантація входить до переліку послуг клініки. Чи підходить вам цей метод, визначається після огляду та консультації лікаря."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Чи потрібні профілактичні візити, якщо зуби не болять?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Так. Профілактика карієсу та регулярні огляди допомагають помітити проблему на ранньому етапі, коли лікування зазвичай простіше."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Де знаходиться клініка FDENTIST Life?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Клініка знаходиться в Києві за адресою: вул. Ованеса Туманяна, 15А. Карту та маршрут можна відкрити в розділі «Контакти»."
-      }
-    }
-  ]
-}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dentist","name":"FDENTIST Life","image":"https://images.pexels.com/photos/6629405/pexels-photo-6629405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940","telephone":"+380980220099","priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"вул. Ованеса Туманяна, 15А","addressLocality":"Київ","addressCountry":"UA"},"medicalSpecialty":"Dentistry"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Чи приймаєте ви дітей?","acceptedAnswer":{"@type":"Answer","text":"Так, FDENTIST Life працює як сімейна клініка: ми приймаємо і дорослих, і дітей."}},
+{"@type":"Question","name":"Скільки коштує лікування?","acceptedAnswer":{"@type":"Answer","text":"Вартість залежить від задачі та плану лікування. Уточнюйте за телефоном 098 022 00 99: орієнтовну суму повідомимо до початку."}},
+{"@type":"Question","name":"Чи виконуєте ви імплантацію зубів?","acceptedAnswer":{"@type":"Answer","text":"Так, імплантація входить до наших послуг. Після консультації лікар запропонує план з урахуванням вашої ситуації."}},
+{"@type":"Question","name":"Як часто потрібно приходити на профілактику?","acceptedAnswer":{"@type":"Answer","text":"Зазвичай стоматологи радять профілактичний огляд раз на пів року, але лікар підкаже індивідуальний графік."}},
+{"@type":"Question","name":"Як записатися на прийом?","acceptedAnswer":{"@type":"Answer","text":"Зателефонуйте за номером 098 022 00 99 і ми підберемо зручний час візиту."}},
+{"@type":"Question","name":"Де розташована клініка?","acceptedAnswer":{"@type":"Answer","text":"Клініка знаходиться в Києві за адресою: вул. Ованеса Туманяна, 15А."}}]}</script>
 </head>
+<body class="bg-slate-50 font-sans text-slate-700 antialiased">
 
-<body class="bg-white text-slate-700 antialiased">
-
-<!-- HEADER -->
-<header class="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-    <a href="#top" class="flex items-center gap-2" aria-label="FDENTIST Life — на початок">
-      <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-700 text-white">
-        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5c-1.2-1.6-3-2.2-4.6-1.8C5.3 5.2 4.5 7.3 5 9.5c.4 1.8.8 3 1.1 4.8.3 2 .7 5.2 2.2 5.2 1.3 0 1.2-3.2 2-4.2.4-.5 1-.6 1.7-.6s1.3.1 1.7.6c.8 1 .7 4.2 2 4.2 1.5 0 1.9-3.200 2.2-5.200.3-1.800.7-3 1.100-4.800.5-2.200-.3-4.300-2.400-4.800-1.600-.4-3.400.2-4.600 1.800z"/></svg>
-      </span>
-      <span class="text-lg font-extrabold tracking-tight text-slate-900">FDENTIST <span class="text-teal-700">Life</span></span>
-    </a>
-    <nav class="hidden items-center gap-7 text-sm font-semibold text-slate-700 md:flex" aria-label="Головне меню">
-      <a href="#services" class="transition hover:text-teal-700">Послуги</a>
-      <a href="#why" class="transition hover:text-teal-700">Чому ми</a>
-      <a href="#process" class="transition hover:text-teal-700">Як працюємо</a>
-      <a href="#faq" class="transition hover:text-teal-700">Питання</a>
-      <a href="#contact" class="transition hover:text-teal-700">Контакти</a>
-    </nav>
-    <a href="tel:+380980220099" class="inline-flex items-center gap-2 rounded-full bg-teal-700 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-teal-700/20 transition hover:bg-teal-800">
-      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.250.2 2.450.57 3.600a1 1 0 01-.25 1z"/></svg>
-      Подзвонити
-    </a>
-  </div>
+<header class="sticky top-0 z-40 border-b border-slate-100 bg-white/90 backdrop-blur">
+<div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+<a href="#" class="font-serif text-xl font-bold text-teal-800">FDENTIST <span class="text-slate-900">Life</span></a>
+<nav class="hidden gap-6 text-sm font-semibold md:flex" aria-label="Меню">
+<a href="#services" class="hover:text-teal-700">Послуги</a>
+<a href="#why" class="hover:text-teal-700">Переваги</a>
+<a href="#steps" class="hover:text-teal-700">Як працюємо</a>
+<a href="#faq" class="hover:text-teal-700">Питання</a>
+<a href="#contact" class="hover:text-teal-700">Контакти</a>
+</nav>
+<a href="tel:+380980220099" class="btn-p !px-5 !py-2.5 text-sm">Подзвонити</a>
+</div>
 </header>
 
-<main id="top">
-
-<!-- HERO -->
-<section class="relative overflow-hidden bg-gradient-to-br from-teal-50 via-white to-sky-50">
-  <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-2 lg:gap-14">
-    <div>
-      <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-teal-800 shadow-sm ring-1 ring-teal-100">
-        Київ · вул. Ованеса Туманяна, 15А
-      </p>
-      <h1 class="font-display text-4xl font-bold leading-tight text-slate-900 sm:text-5xl lg:text-[3.4rem]">
-        Стоматологія Київ: турбота про усмішку всієї родини
-      </h1>
-      <p class="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">
-        FDENTIST Life — сімейна клініка для дорослих і дітей. Від профілактики карієсу до імплантації та естетичної стоматології — все в одному місці.
-      </p>
-      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-        <a href="tel:+380980220099" class="inline-flex items-center justify-center gap-2 rounded-2xl bg-teal-700 px-7 py-4 text-base font-bold text-white shadow-xl shadow-teal-700/25 transition hover:-translate-y-0.5 hover:bg-teal-800">
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.250.2 2.450.57 3.600a1 1 0 01-.25 1z"/></svg>
-          098 022 00 99
-        </a>
-        <a href="#contact" class="inline-flex items-center justify-center rounded-2xl border-2 border-teal-700 bg-white px-7 py-4 text-base font-bold text-teal-800 transition hover:-translate-y-0.5 hover:bg-teal-50">
-          Записатися
-        </a>
-      </div>
-      <ul class="mt-8 flex flex-wrap gap-2.5 text-sm font-semibold text-slate-700" aria-label="Переваги клініки">
-        <li class="rounded-full bg-white px-4 py-2 shadow-sm ring-1 ring-slate-100">👨‍👩‍👧 Дорослі й діти</li>
-        <li class="rounded-full bg-white px-4 py-2 shadow-sm ring-1 ring-slate-100">🦷 Імплантація</li>
-        <li class="rounded-full bg-white px-4 py-2 shadow-sm ring-1 ring-slate-100">✨ Естетична стоматологія</li>
-      </ul>
-    </div>
-    <div class="relative">
-      <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-teal-200/60 to-sky-200/60 blur-2xl" aria-hidden="true"></div>
-      <img src="https://images.pexels.com/photos/6629405/pexels-photo-6629405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Прийом у стоматологічній клініці FDENTIST Life" width="940" height="650" class="relative h-72 w-full rounded-3xl object-cover shadow-2xl sm:h-96 lg:h-[30rem]">
-    </div>
-  </div>
+<main>
+<section class="bg-gradient-to-br from-teal-50 via-white to-sky-50">
+<div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 md:grid-cols-2 md:py-24">
+<div>
+<p class="mb-4 inline-block rounded-full bg-teal-100 px-4 py-1 text-sm font-bold text-teal-900">Сімейна клініка · вул. Ованеса Туманяна, 15А</p>
+<h1 class="font-serif text-4xl font-bold leading-tight text-slate-900 md:text-5xl">Стоматологія в Києві, якій довіряють усією родиною</h1>
+<p class="mt-5 text-lg text-slate-600">Від профілактики карієсу до імплантації та естетичної стоматології. Піклуємося про зуби дорослих і дітей в одному місці.</p>
+<div class="mt-8 flex flex-col gap-3 sm:flex-row">
+<a href="tel:+380980220099" class="btn-p"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>098 022 00 99</a>
+<a href="#contact" class="btn-o">Записатися</a>
+</div>
+<ul class="mt-8 flex flex-wrap gap-2 text-sm font-semibold">
+<li class="rounded-full bg-white px-4 py-2 shadow ring-1 ring-slate-100">Дорослі та діти</li>
+<li class="rounded-full bg-white px-4 py-2 shadow ring-1 ring-slate-100">Імплантація</li>
+<li class="rounded-full bg-white px-4 py-2 shadow ring-1 ring-slate-100">Естетична стоматологія</li>
+</ul>
+</div>
+<img src="https://images.pexels.com/photos/6629405/pexels-photo-6629405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Стоматологічний кабінет клініки FDENTIST Life у Києві" width="940" height="650" class="h-72 w-full rounded-2xl object-cover shadow-2xl md:h-[30rem]" fetchpriority="high">
+</div>
 </section>
 
-<!-- USP -->
-<section class="py-16 sm:py-20" aria-labelledby="usp-title">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <h2 id="usp-title" class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">Чим клініка корисна вашій родині</h2>
-    <p class="mt-3 max-w-2xl text-slate-600">Один адрес для всієї родини: від першого огляду дитини до складних випадків у дорослих.</p>
-    <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      <article class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3.5"/><path d="M2.5 20c0-3.500 2.900-6 6.500-6s6.500 2.500 6.500 6"/><circle cx="17.500" cy="9" r="2.500"/><path d="M17.500 14c2.500 0 4 1.800 4 4.500"/></svg>
-        </span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Сімейний формат</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Приймаємо і дорослих, і дітей — не потрібно шукати окремі клініки.</p>
-      </article>
-      <article class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.500-3 8-7 10-4-2-7-5.500-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
-        </span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Профілактика</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Піклуємося про здоров’я зубів до появи болю, щоб лікування було простішим.</p>
-      </article>
-      <article class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800L12 3z"/><path d="M19 15l.8 2.200L22 18l-2.200.8L19 21l-.8-2.200L16 18l2.200-.8L19 15z"/></svg>
-        </span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Естетична стоматологія</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Окремий напрям для тих, хто хоче не лише здорову, а й гарну усмішку.</p>
-      </article>
-      <article class="rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.500s-7.500-4.500-7.500-10A4.500 4.500 0 0112 7.500a4.500 4.500 0 017.500 3c0 5.500-7.500 10-7.500 10z"/></svg>
-        </span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Довіра пацієнтів</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">За даними сайту клініки, пацієнти рекомендують її рідним та друзям.</p>
-      </article>
-    </div>
-  </div>
+<section class="sec" aria-labelledby="utp">
+<h2 id="utp" class="h2 text-center">Чому з нами комфортно</h2>
+<div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 100-6 3 3 0 000 6zM8 11a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c4-1 8 1 8 5"/></svg></div><h3 class="font-bold text-slate-900">Для всієї родини</h3><p class="mt-2 text-sm">Лікуємо і дорослих, і дітей, тож не потрібно шукати різних лікарів.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"/></svg></div><h3 class="font-bold text-slate-900">Уважність до пацієнта</h3><p class="mt-2 text-sm">Лікарі вислуховують і пояснюють кожен крок лікування.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></div><h3 class="font-bold text-slate-900">Естетика усмішки</h3><p class="mt-2 text-sm">Окремий напрям естетичної стоматології для гарного й природного результату.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3 class="font-bold text-slate-900">Профілактика</h3><p class="mt-2 text-sm">Допомагаємо вберегти зуби від карієсу, перш ніж він завдасть клопоту.</p></article>
+</div>
 </section>
 
-<!-- SERVICES -->
-<section id="services" class="bg-slate-50 py-16 sm:py-20" aria-labelledby="services-title">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <h2 id="services-title" class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">Послуги стоматології у Києві</h2>
-    <p class="mt-3 max-w-2xl text-slate-600">Вартість залежить від клінічної ситуації — уточнюйте за телефоном або під час консультації.</p>
-    <div class="mt-10 grid items-stretch gap-6 lg:grid-cols-5">
-      <div class="grid gap-5 sm:grid-cols-2 lg:col-span-3">
-        <article class="flex flex-col rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-          <h3 class="text-lg font-bold text-slate-900">Профілактика карієсу</h3>
-          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Огляд, рекомендації з догляду та заходи, що допомагають зберегти зуби здоровими.</p>
-          <p class="mt-4 text-sm font-bold text-teal-800">Вартість уточнюйте</p>
-        </article>
-        <article class="flex flex-col rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-          <h3 class="text-lg font-bold text-slate-900">Імплантація</h3>
-          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Відновлення втрачених зубів. Метод і етапи визначаються після огляду та консультації.</p>
-          <p class="mt-4 text-sm font-bold text-teal-800">Вартість уточнюйте</p>
-        </article>
-        <article class="flex flex-col rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-          <h3 class="text-lg font-bold text-slate-900">Сімейна стоматологія для дорослих та дітей</h3>
-          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Піклування про зуби всієї родини в одній клініці — зручно для батьків і спокійніше для дітей.</p>
-          <p class="mt-4 text-sm font-bold text-teal-800">Вартість уточнюйте</p>
-        </article>
-        <article class="flex flex-col rounded-2xl bg-white p-6 shadow-lg shadow-slate-200/60 ring-1 ring-slate-100 transition hover:-translate-y-1 hover:shadow-xl">
-          <h3 class="text-lg font-bold text-slate-900">Естетична стоматологія</h3>
-          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Робота над виглядом усмішки, щоб ви почувалися впевнено щодня.</p>
-          <p class="mt-4 text-sm font-bold text-teal-800">Вартість уточнюйте</p>
-        </article>
-      </div>
-      <div class="lg:col-span-2">
-        <img src="https://images.pexels.com/photos/7789678/pexels-photo-7789678.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Стоматологічне лікування в клініці" width="940" height="650" loading="lazy" class="h-72 w-full rounded-3xl object-cover shadow-xl lg:h-full lg:min-h-[28rem]">
-      </div>
-    </div>
-    <p class="mt-8 text-sm text-slate-600">Не знайшли потрібну послугу? <a href="tel:+380980220099" class="font-bold text-teal-800 underline underline-offset-4 hover:text-teal-900">Зателефонуйте</a> — підкажемо, чим можемо допомогти.</p>
-  </div>
+<section id="services" class="bg-white">
+<div class="sec">
+<h2 class="h2 text-center">Наші послуги</h2>
+<p class="mx-auto mt-3 max-w-2xl text-center text-slate-600">Вартість залежить від клінічної ситуації — уточнюйте за телефоном, і ми назвемо її до початку лікування.</p>
+<div class="mt-12 grid gap-6 sm:grid-cols-2">
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3 class="text-xl font-bold text-slate-900">Профілактика карієсу</h3><p class="mt-2">Огляд, рекомендації з догляду та заходи, що допомагають зберегти здорові зуби. Вартість уточнюйте.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M8 3h8l-1 5H9zM10 8v13M14 8v13M9 12h6M9 16h6"/></svg></div><h3 class="text-xl font-bold text-slate-900">Імплантація</h3><p class="mt-2">Відновлення відсутніх зубів із чітким планом лікування після консультації. Вартість уточнюйте.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 100-6 3 3 0 000 6zM8 11a3 3 0 100-6 3 3 0 000 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c4-1 8 1 8 5"/></svg></div><h3 class="text-xl font-bold text-slate-900">Сімейна стоматологія</h3><p class="mt-2">Допомога дорослим і дітям: зручно записати всю родину в одну клініку. Вартість уточнюйте.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></div><h3 class="text-xl font-bold text-slate-900">Естетична стоматологія</h3><p class="mt-2">Робота над виглядом усмішки, щоб вона була гармонійною та природною. Вартість уточнюйте.</p></article>
+</div>
+</div>
 </section>
 
-<!-- WHY -->
-<section id="why" class="py-16 sm:py-20" aria-labelledby="why-title">
-  <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14">
-    <img src="https://images.pexels.com/photos/12746003/pexels-photo-12746003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Лікар і пацієнт під час консультації" width="940" height="650" loading="lazy" class="h-80 w-full rounded-3xl object-cover shadow-xl sm:h-[28rem]">
-    <div>
-      <h2 id="why-title" class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">Чому обирають FDENTIST Life</h2>
-      <ul class="mt-8 space-y-5">
-        <li class="flex gap-4">
-          <span class="mt-1 flex h-8 w-8 flex-none items-center justify-center rounded-full bg-teal-700 text-white" aria-hidden="true">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
-          </span>
-          <div>
-            <h3 class="font-bold text-slate-900">Команда, яка розуміє пацієнтів</h3>
-            <p class="mt-1 text-slate-600">Досвідчені стоматологи, які, за описом клініки, уважно ставляться до потреб кожного пацієнта.</p>
-          </div>
-        </li>
-        <li class="flex gap-4">
-          <span class="mt-1 flex h-8 w-8 flex-none items-center justify-center rounded-full bg-teal-700 text-white" aria-hidden="true">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
-          </span>
-          <div>
-            <h3 class="font-bold text-slate-900">Широкий спектр у одній клініці</h3>
-            <p class="mt-1 text-slate-600">Профілактика, імплантація та естетична стоматологія — без необхідності їздити по різних місцях.</p>
-          </div>
-        </li>
-        <li class="flex gap-4">
-          <span class="mt-1 flex h-8 w-8 flex-none items-center justify-center rounded-full bg-teal-700 text-white" aria-hidden="true">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
-          </span>
-          <div>
-            <h3 class="font-bold text-slate-900">Рекомендації від пацієнтів</h3>
-            <p class="mt-1 text-slate-600">За даними сайту клініки, пацієнти радять її рідним і друзям.</p>
-          </div>
-        </li>
-        <li class="flex gap-4">
-          <span class="mt-1 flex h-8 w-8 flex-none items-center justify-center rounded-full bg-teal-700 text-white" aria-hidden="true">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
-          </span>
-          <div>
-            <h3 class="font-bold text-slate-900">Прозорі домовленості</h3>
-            <p class="mt-1 text-slate-600">План лікування й вартість обговорюються до початку робіт.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </div>
+<section id="why" class="sec">
+<div class="grid items-center gap-10 md:grid-cols-2">
+<img src="https://images.pexels.com/photos/7789678/pexels-photo-7789678.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Лікар-стоматолог спілкується з пацієнтом" width="940" height="650" loading="lazy" class="h-80 w-full rounded-2xl object-cover shadow-xl md:h-[26rem]">
+<div>
+<h2 class="h2">Чому обирають FDENTIST Life</h2>
+<ul class="mt-8 space-y-5">
+<li class="flex gap-4"><span class="ico !mb-0 shrink-0"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3 class="font-bold text-slate-900">Команда, що розуміє пацієнтів</h3><p class="text-slate-600">Стоматологи, які слухають і враховують ваші побажання та хвилювання.</p></div></li>
+<li class="flex gap-4"><span class="ico !mb-0 shrink-0"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3 class="font-bold text-slate-900">Рекомендують рідним і друзям</h3><p class="text-slate-600">Пацієнти радять клініку близьким, і це найкраща довіра.</p></div></li>
+<li class="flex gap-4"><span class="ico !mb-0 shrink-0"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><h3 class="font-bold text-slate-900">Від профілактики до імплантації</h3><p class="text-slate-600">Основні напрями лікування — в одній клініці, без пошуків окремих фахівців.</p></div></li>
+</ul>
+</div>
+</div>
 </section>
 
-<!-- PROCESS -->
-<section id="process" class="bg-teal-50/70 py-16 sm:py-20" aria-labelledby="process-title">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <h2 id="process-title" class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">Як проходить візит до стоматолога</h2>
-    <ol class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      <li class="rounded-2xl bg-white p-6 shadow-lg shadow-teal-900/5 ring-1 ring-teal-100">
-        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-700 text-lg font-extrabold text-white">1</span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Дзвінок</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Телефонуєте за номером 098 022 00 99 і обираєте зручний час.</p>
-      </li>
-      <li class="rounded-2xl bg-white p-6 shadow-lg shadow-teal-900/5 ring-1 ring-teal-100">
-        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-700 text-lg font-extrabold text-white">2</span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Огляд і консультація</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Лікар оцінює стан зубів і з’ясовує, що вас турбує.</p>
-      </li>
-      <li class="rounded-2xl bg-white p-6 shadow-lg shadow-teal-900/5 ring-1 ring-teal-100">
-        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-700 text-lg font-extrabold text-white">3</span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">План і вартість</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Пояснюємо варіанти лікування та узгоджуємо вартість до початку робіт.</p>
-      </li>
-      <li class="rounded-2xl bg-white p-6 shadow-lg shadow-teal-900/5 ring-1 ring-teal-100">
-        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-700 text-lg font-extrabold text-white">4</span>
-        <h3 class="mt-4 text-lg font-bold text-slate-900">Лікування і догляд</h3>
-        <p class="mt-2 text-sm leading-relaxed text-slate-600">Проводимо лікування та даємо рекомендації, як зберегти результат.</p>
-      </li>
-    </ol>
-  </div>
+<section id="steps" class="bg-teal-900 text-white">
+<div class="sec">
+<h2 class="h2 text-center !text-white">Як ми працюємо</h2>
+<ol class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<li class="rounded-2xl bg-white/10 p-7"><span class="font-serif text-4xl font-bold text-teal-200">1</span><h3 class="mt-3 font-bold">Дзвінок або заявка</h3><p class="mt-2 text-sm text-teal-50">Телефонуєте, і ми підбираємо зручний час візиту.</p></li>
+<li class="rounded-2xl bg-white/10 p-7"><span class="font-serif text-4xl font-bold text-teal-200">2</span><h3 class="mt-3 font-bold">Огляд і консультація</h3><p class="mt-2 text-sm text-teal-50">Лікар оцінює стан зубів і відповідає на ваші питання.</p></li>
+<li class="rounded-2xl bg-white/10 p-7"><span class="font-serif text-4xl font-bold text-teal-200">3</span><h3 class="mt-3 font-bold">План і вартість</h3><p class="mt-2 text-sm text-teal-50">Пояснюємо етапи лікування й узгоджуємо вартість до початку.</p></li>
+<li class="rounded-2xl bg-white/10 p-7"><span class="font-serif text-4xl font-bold text-teal-200">4</span><h3 class="mt-3 font-bold">Лікування та догляд</h3><p class="mt-2 text-sm text-teal-50">Проводимо лікування й даємо рекомендації щодо домашнього догляду.</p></li>
+</ol>
+</div>
 </section>
 
-<!-- TRUST -->
-<section class="py-16 sm:py-20" aria-labelledby="trust-title">
-  <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <div class="grid items-center gap-8 rounded-3xl bg-slate-900 p-8 text-white shadow-2xl sm:p-12 lg:grid-cols-2">
-      <div>
-        <h2 id="trust-title" class="font-display text-3xl font-bold sm:text-4xl">Рейтинг у Google</h2>
-        <p class="mt-4 leading-relaxed text-slate-300">Не вірте нам на слово — перегляньте оцінки та відгуки пацієнтів на картці клініки в Google Maps і складіть власну думку.</p>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%B2%D1%83%D0%BB.%20%D0%9E%D0%B2%D0%B0%D0%BD%D0%B5%D1%81%D0%B0%20%D0%A2%D1%83%D0%BC%D0%B0%D0%BD%D1%8F%D0%BD%D0%B0%2C%2015%D0%90%2C%20%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener noreferrer" class="mt-7 inline-flex items-center gap-2 rounded-2xl bg-white px-6 py-3.5 font-bold text-slate-900 transition hover:-translate-y-0.5 hover:bg-teal-50">
-          Відкрити в Google Maps
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-      <div class="flex items-center gap-5 rounded-2xl bg-white/10 p-6 ring-1 ring-white/15">
-        <div class="flex h-16 w-16 flex-none items-center justify-center rounded-2xl bg-amber-400 text-3xl text-slate-900" aria-hidden="true">★</div>
-        <p class="text-slate-200">Оцінка й кількість відгуків відображаються на сторінці клініки в Google Maps.</p>
-      </div>
-    </div>
-  </div>
+<section class="sec" aria-labelledby="trust">
+<div class="card mx-auto max-w-3xl text-center !p-10">
+<div class="ico mx-auto"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div>
+<h2 id="trust" class="h2">Рейтинг у Google</h2>
+<p class="mt-4 text-slate-600">Реальні оцінки та відгуки пацієнтів FDENTIST Life ви знайдете на картці клініки в Google Maps. Оцініть самі, перш ніж записатися.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=FDENTIST%20Life%20%D0%B2%D1%83%D0%BB.%20%D0%9E%D0%B2%D0%B0%D0%BD%D0%B5%D1%81%D0%B0%20%D0%A2%D1%83%D0%BC%D0%B0%D0%BD%D1%8F%D0%BD%D0%B0%2C%2015%D0%90%2C%20%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener" class="btn-o mt-6">Відгуки в Google Maps</a>
+</div>
 </section>
 
-<!-- FAQ -->
-<section id="faq" class="bg-slate-50 py-16 sm:py-20" aria-labelledby="faq-title">
-  <div class="mx-auto max-w-3xl px-4 sm:px-6">
-    <h2 id="faq-title" class="font-display text-3xl font-bold text-slate-900 sm:text-4xl">Поширені питання</h2>
-    <div class="mt-8 space-y-3">
-      <details class="rounded-2xl bg-white shadow-md shadow-slate-200/60 ring-1 ring-slate-100">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-bold text-slate-900">
-          Чи приймаєте ви дітей?
-          <svg class="chev h-5 w-5 flex-none text-teal-700 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        </summary>
-        <p class="px-5 pb-5 leading-relaxed text-slate-600">Так. FDENTIST Life надає сімейні стоматологічні послуги як для дорослих, так і для дітей. Деталі прийому уточнюйте за телефоном 098 022 00 99.</p>
-      </details>
-      <details class="rounded-2xl bg-white shadow-md shadow-slate-200/60 ring-1 ring-slate-100">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-bold text-slate-900">
-          Як записатися на прийом у стоматологію в Києві?
-          <svg class="chev h-5 w-5 flex-none text-teal-700 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        </summary>
-        <p class="px-5 pb-5 leading-relaxed text-slate-600">Зателефонуйте за номером 098 022 00 99 — адміністратор підбере зручний час візиту. Клініка розташована за адресою: вул. Ованеса Туманяна, 15А, Київ.</p>
-      </details>
-      <details class="rounded-2xl bg-white shadow-md shadow-slate-200/60 ring-1 ring-slate-100">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-bold text-slate-900">
-          Скільки коштує лікування?
-          <svg class="chev h-5 w-5 flex-none text-teal-700 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        </summary>
-        <p class="px-5 pb-5 leading-relaxed text-slate-600">Вартість залежить від конкретної ситуації та обсягу робіт, тому її уточнюйте за телефоном або під час консультації. Після огляду лікар пояснює план лікування.</p>
-      </details>
-      <details class="rounded-2xl bg-white shadow-md shadow-slate-200/60 ring-1 ring-slate-100">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-bold text-slate-900">
-          Чи виконується імплантація зубів?
-          <svg class="chev h-5 w-5 flex-none text-teal-700 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        </summary>
-        <p class="px-5 pb-5 leading-relaxed text-slate-600">Так, імплантація входить до переліку послуг клініки. Чи підходить вам цей метод, визначається після огляду та консультації лікаря.</p>
-      </details>
-      <details class="rounded-2xl bg-white shadow-md shadow-slate-200/60 ring-1 ring-slate-100">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-bold text-slate-900">
-          Чи потрібні профілактичні візити, якщо з
+<section id="faq" class="bg-white">
+<div class="sec !max-w-3xl">
+<h2 class="h2 text-center">Часті питання</h2>
+<div class="mt-10 space-y-3">
+<details class="faq"><summary>Чи приймаєте ви дітей?</summary><p>Так, FDENTIST Life працює як сімейна клініка: ми приймаємо і дорослих, і дітей.</p></details>
+<details class="faq"><summary>Скільки коштує лікування?</summary><p>Вартість залежить від задачі та плану лікування. Уточнюйте за телефоном 098 022 00 99: орієнтовну суму повідомимо до початку.</p></details>
+<details class="faq"><summary>Чи виконуєте ви імплантацію зубів?</summary><p>Так, імплантація входить до наших послуг. Після консультації лікар запропонує план з урахуванням вашої ситуації.</p></details>
+<details class="faq"><summary>Як часто потрібно приходити на профілактику?</summary><p>Зазвичай стоматологи радять профілактичний огляд раз на пів року, але лікар підкаже індивідуальний графік.</p></details>
+<details class="faq"><summary>Як записатися на прийом?</summary><p>Зателефонуйте за номером 098 022 00 99 і ми підберемо зручний час візиту.</p></details>
+<details class="faq"><summary>Де розташована клініка?</summary><p>У Києві за адресою: вул. Ованеса Туманяна, 15А.</p></details>
+</div>
+</div>
+</section>
+
+<section id="contact" class="sec">
+<h2 class="h2 text-center">Запис на прийом</h2>
+<div class="mt-12 grid gap-8 md:grid-cols-2">
+<div class="card !p-8">
+<h3 class="text-xl font-bold text-slate-900">Контакти</h3>
+<dl class="mt-5 space-y-4">
+<div><dt class="text-sm font-bold text-teal-800">Адреса</dt><dd>м. Київ, вул. Ованеса Туманяна, 15А</dd></div>
+<div><dt class="text-sm font-bold text-teal-800">Телефон</dt><dd><a href="tel:+380980220099" class="font-bold text-slate-900 hover:text-teal-700">098 022 00 99</a></dd></div>
+<div><dt class="text-sm font-bold text-teal-800">Години роботи</dt><dd>Уточнюйте за телефоном</dd></div>
+</dl>
+<a href="tel:+380980220099" class="btn-p mt-8 w-full !py-5 text-lg"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>Зателефонувати та записатися</a>
+</div>
+<iframe title="Карта: FDENTIST Life, Київ" src="https://maps.google.com/maps?q=%D0%B2%D1%83%D0%BB.%20%D0%9E%D0%B2%D0%B0%D0%BD%D0%B5%D1%81%D0%B0%20%D0%A2%D1%83%D0%BC%D0%B0%D0%BD%D1%8F%D0%BD%D0%B0%2C%2015%D0%90%2C%20%D0%9A%D0%B8%D1%97%D0%B2&output=embed" class="h-80 w-full rounded-2xl border-0 shadow-lg md:h-full md:min-h-[22rem]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</section>
+
+<section class="mx-auto max-w-6xl px-5 pb-16 md:pb-24">
+<div class="relative overflow-hidden rounded-2xl bg-teal-800 px-6 py-14 text-center text-white shadow-2xl md:py-20">
+<img src="https://images.pexels.com/photos/12746003/pexels-photo-12746003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Сучасне стоматологічне обладнання" width="940" height="650" loading="lazy" class="absolute inset-0 h-full w-full object-cover opacity-20">
+<div class="relative">
+<h2 class="font-serif text-3xl font-bold md:text-4xl">Подбайте про усмішку вже сьогодні</h2>
+<p class="mx-auto mt-4 max-w-xl text-teal-50">Зателефонуйте, і ми підберемо зручний час для вас або всієї родини.</p>
+<a href="tel:+380980220099" class="btn-w mt-8 text-lg">098 022 00 99</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="border-t border-slate-200 bg-white">
+<div class="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-10 text-sm md:flex-row md:items-center md:justify-between">
+<div>
+<p class="font-serif text-lg font-bold text-teal-800">FDENTIST Life</p>
+<p>Стоматологічна клініка · м. Київ, вул. Ованеса Туманяна, 15А</p>
+<p>Тел.: <a href="tel:+380980220099" class="font-bold hover:text-teal-700">098 022 00 99</a></p>
+</div>
+<p>© 2025 FDENTIST Life. Усі права захищено.</p>
+</div>
+</footer>
+
+<a href="tel:+380980220099" aria-label="Подзвонити" class="fixed bottom-5 right-5 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-teal-700 text-white shadow-2xl shadow-teal-900/40 transition hover:bg-teal-800 md:hidden"><svg class="ic !h-7 !w-7" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></a>
+<div style="position:fixed;left:12px;bottom:12px;z-index:9999;background:#111;color:#fff;font:12px/1.4 system-ui;padding:8px 12px;border-radius:10px;opacity:.85">Демо-концепт для «FDENTIST Life» · EMPAI Studio</div>
+</body></html>
